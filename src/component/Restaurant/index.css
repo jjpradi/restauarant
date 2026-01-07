@@ -1,0 +1,33 @@
+.category-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.category-item {
+  max-width: 50vw;
+}
+
+.food-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+@media (max-width: 767px) {
+  .category-list {
+    display: flex;
+
+    flex-direction: row;
+
+    overflow-x: scroll;
+
+    box-sizing: content-box;
+  }
+
+  .category-item {
+    min-width: 50vw;
+
+    box-sizing: content-box;
+  }
+}

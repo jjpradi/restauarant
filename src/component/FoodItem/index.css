@@ -1,0 +1,57 @@
+.veg-container {
+  border: solid 3px green;
+  height: 7vh;
+  margin:7px;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.non-veg-container {
+  border: solid 3px red;
+margin: 7px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+  max-height: 7vh;
+}
+
+.veg {
+  border-radius: 55px;
+
+  padding: 13px;
+
+  background-color: green;
+}
+
+.non-veg {
+  border-radius: 55px;
+  padding: 13px;
+  background-color: red;
+}
+
+.img {
+  height: 20vh;
+  width: 20vw;
+}
+
+.first-part {
+  display: flex;
+  flex-direction: row;
+  width: 40vw;
+}
+
+.list-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  border: solid grey 3px;
+
+  max-width: 100%;
+}
